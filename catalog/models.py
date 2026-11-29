@@ -28,3 +28,17 @@ class Product(models.Model):
     class Meta:
         verbose_name = 'продукт'
         verbose_name_plural = 'продукты'
+
+
+class Contact(models.Model):
+    phone = models.CharField(max_length=20, verbose_name='Телефон')
+    email = models.EmailField(verbose_name='Email')
+    address = models.CharField(max_length=200, verbose_name='Адрес')
+    working_hours = models.CharField(max_length=100, verbose_name='Режим работы', blank=True, null=True)
+
+    def __str__(self):
+        return self.email
+
+    class Meta:
+        verbose_name = 'контакт'
+        verbose_name_plural = 'контакты'
