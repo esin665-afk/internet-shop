@@ -1,256 +1,91 @@
 [
 {
     "model": "catalog.category",
-    "pk": 1,
-    "fields": {
-        "name": "Электроника",
-        "description": "Товары для дома и офиса"
-    }
-},
-{
-    "model": "catalog.category",
-    "pk": 2,
-    "fields": {
-        "name": "Одежда",
-        "description": "Мужская и женская одежда"
-    }
-},
-{
-    "model": "catalog.category",
-    "pk": 3,
-    "fields": {
-        "name": "Книги",
-        "description": "Художественная и учебная литература"
-    }
-},
-{
-    "model": "catalog.category",
-    "pk": 4,
-    "fields": {
-        "name": "Электроника",
-        "description": "Товары для дома и офиса"
-    }
-},
-{
-    "model": "catalog.category",
-    "pk": 5,
-    "fields": {
-        "name": "Одежда",
-        "description": "Мужская и женская одежда"
-    }
-},
-{
-    "model": "catalog.category",
-    "pk": 6,
-    "fields": {
-        "name": "Книги",
-        "description": "Художественная и учебная литература"
-    }
-},
-{
-    "model": "catalog.category",
-    "pk": 7,
-    "fields": {
-        "name": "Электроника",
-        "description": "Товары для дома и офиса"
-    }
-},
-{
-    "model": "catalog.category",
-    "pk": 8,
-    "fields": {
-        "name": "Одежда",
-        "description": "Мужская и женская одежда"
-    }
-},
-{
-    "model": "catalog.category",
-    "pk": 9,
-    "fields": {
-        "name": "Книги",
-        "description": "Художественная и учебная литература"
-    }
-},
-{
-    "model": "catalog.product",
-    "pk": 1,
-    "fields": {
-        "name": "Ноутбук",
-        "description": "Мощный ноутбук для работы",
-        "image": "",
-        "category": 1,
-        "price": "80000.00",
-        "created_at": "2026-11-29T15:22:02.324Z",
-        "updated_at": "2026-11-29T15:34:24.492Z"
-    }
-},
-{
-    "model": "catalog.product",
-    "pk": 2,
-    "fields": {
-        "name": "Смартфон",
-        "description": "Последняя модель с отличной камерой",
-        "image": "",
-        "category": 1,
-        "price": "45000.00",
-        "created_at": "2026-11-29T15:22:02.407Z",
-        "updated_at": "2026-11-29T15:22:02.407Z"
-    }
-},
-{
-    "model": "catalog.product",
-    "pk": 4,
-    "fields": {
-        "name": "Джинсы",
-        "description": "Классические джинсы",
-        "image": "",
-        "category": 2,
-        "price": "3500.00",
-        "created_at": "2026-11-29T15:22:02.425Z",
-        "updated_at": "2026-11-29T15:22:02.425Z"
-    }
-},
-{
-    "model": "catalog.product",
-    "pk": 5,
-    "fields": {
-        "name": "Python для начинающих",
-        "description": "Книга по основам Python",
-        "image": "",
-        "category": 3,
-        "price": "1200.00",
-        "created_at": "2026-11-29T15:22:04.421Z",
-        "updated_at": "2026-11-29T15:22:04.421Z"
-    }
-},
-{
-    "model": "catalog.product",
-    "pk": 6,
-    "fields": {
-        "name": "Ноутбук",
-        "description": "Мощный ноутбук для работы",
-        "image": "",
-        "category": 4,
-        "price": "75000.00",
-        "created_at": "2026-11-29T15:44:43.389Z",
-        "updated_at": "2026-11-29T15:44:43.389Z"
-    }
-},
-{
-    "model": "catalog.product",
-    "pk": 7,
-    "fields": {
-        "name": "Смартфон",
-        "description": "Последняя модель с отличной камерой",
-        "image": "",
-        "category": 4,
-        "price": "45000.00",
-        "created_at": "2026-11-29T15:44:43.506Z",
-        "updated_at": "2026-11-29T15:44:43.506Z"
-    }
-},
-{
-    "model": "catalog.product",
-    "pk": 8,
-    "fields": {
-        "name": "Футболка",
-        "description": "Хлопковая футболка",
-        "image": "",
-        "category": 5,
-        "price": "1500.00",
-        "created_at": "2026-11-29T15:44:43.547Z",
-        "updated_at": "2026-11-29T15:44:43.547Z"
-    }
-},
-{
-    "model": "catalog.product",
-    "pk": 9,
-    "fields": {
-        "name": "Джинсы",
-        "description": "Классические джинсы",
-        "image": "",
-        "category": 5,
-        "price": "3500.00",
-        "created_at": "2026-11-29T15:44:43.581Z",
-        "updated_at": "2026-11-29T15:44:43.581Z"
-    }
-},
-{
-    "model": "catalog.product",
     "pk": 10,
     "fields": {
-        "name": "Python для начинающих",
-        "description": "Книга по основам Python",
-        "image": "",
-        "category": 6,
-        "price": "1200.00",
-        "created_at": "2026-11-29T15:44:43.590Z",
-        "updated_at": "2026-11-29T15:44:43.590Z"
+        "name": "Электроника",
+        "description": "Товары для дома и офиса"
+    }
+},
+{
+    "model": "catalog.category",
+    "pk": 11,
+    "fields": {
+        "name": "Одежда",
+        "description": "Мужская и женская одежда"
+    }
+},
+{
+    "model": "catalog.category",
+    "pk": 12,
+    "fields": {
+        "name": "Книги",
+        "description": "Художественная и учебная литература"
     }
 },
 {
     "model": "catalog.product",
-    "pk": 11,
+    "pk": 16,
     "fields": {
         "name": "Ноутбук",
         "description": "Мощный ноутбук для работы",
         "image": "",
-        "category": 7,
-        "price": "75000.00",
-        "created_at": "2026-11-29T15:46:52.880Z",
-        "updated_at": "2026-11-29T15:46:52.880Z"
+        "category": 10,
+        "price": "80000.00",
+        "created_at": "2026-11-29T16:23:31.043Z",
+        "updated_at": "2026-11-29T16:23:31.057Z"
     }
 },
 {
     "model": "catalog.product",
-    "pk": 12,
+    "pk": 17,
     "fields": {
         "name": "Смартфон",
         "description": "Последняя модель с отличной камерой",
         "image": "",
-        "category": 7,
+        "category": 10,
         "price": "45000.00",
-        "created_at": "2026-11-29T15:46:52.959Z",
-        "updated_at": "2026-11-29T15:46:52.959Z"
+        "created_at": "2026-11-29T16:23:31.096Z",
+        "updated_at": "2026-11-29T16:23:31.096Z"
     }
 },
 {
     "model": "catalog.product",
-    "pk": 13,
+    "pk": 18,
     "fields": {
         "name": "Футболка",
         "description": "Хлопковая футболка",
         "image": "",
-        "category": 8,
+        "category": 11,
         "price": "1500.00",
-        "created_at": "2026-11-29T15:46:52.987Z",
-        "updated_at": "2026-11-29T15:46:52.987Z"
+        "created_at": "2026-11-29T16:23:31.139Z",
+        "updated_at": "2026-11-29T16:23:31.139Z"
     }
 },
 {
     "model": "catalog.product",
-    "pk": 14,
+    "pk": 19,
     "fields": {
         "name": "Джинсы",
         "description": "Классические джинсы",
         "image": "",
-        "category": 8,
+        "category": 11,
         "price": "3500.00",
-        "created_at": "2026-11-29T15:46:53.031Z",
-        "updated_at": "2026-11-29T15:46:53.031Z"
+        "created_at": "2026-11-29T16:23:31.180Z",
+        "updated_at": "2026-11-29T16:23:31.180Z"
     }
 },
 {
     "model": "catalog.product",
-    "pk": 15,
+    "pk": 20,
     "fields": {
         "name": "Python для начинающих",
         "description": "Книга по основам Python",
         "image": "",
-        "category": 9,
+        "category": 12,
         "price": "1200.00",
-        "created_at": "2026-11-29T15:46:53.071Z",
-        "updated_at": "2026-11-29T15:46:53.071Z"
+        "created_at": "2026-11-29T16:23:31.188Z",
+        "updated_at": "2026-11-29T16:23:31.188Z"
     }
 }
 ]
