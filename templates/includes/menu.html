@@ -1,0 +1,11 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="{% url 'shop:home' %}">Мой Магазин</a>
+        <div class="navbar-nav">
+            <a class="nav-link" href="{% url 'shop:home' %}">Главная</a>
+            <a class="nav-link" href="{% url 'shop:contacts' %}">Контакты</a>
+            <!-- Добавили кнопку -->
+            <a class="nav-link text-warning" href="{% url 'shop:add_product' %}">+ Добавить товар</a>
+        </div>
+    </div>
+</nav>
