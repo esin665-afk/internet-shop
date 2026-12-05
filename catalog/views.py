@@ -1,17 +1,22 @@
 from django.shortcuts import render, get_object_or_404, redirect # <-- добавили redirect
 from .models import Product, Contact
 from .forms import ProductForm
+from django.core.paginator import Paginator
 
 
 def home(request):
-    products = Product.objects.all()
+    # Получаем все товары
+    product_list = Product.objects.all()
 
-    # Вывод в консоль
-    for product in products:
-        print(f"{product.id}: {product.name} - {product.price} руб.")
+    # Создаем пагинатор: по 6 товаров на страницу
+    paginator = Paginator(product_list, 6)
+
+    # Получаем номер текущей страницы из GET-запроса (например, ?page=2)
+    page_number = request.GET.get('page')
+    page_obj = paginator.get_page(page_number)
 
     context = {
-        'products': products,
+        'products': page_obj,  # Передаем в шаблон объект страницы (page_obj), а не весь список
     }
     return render(request, 'home.html', context)
 
