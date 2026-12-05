@@ -4,7 +4,6 @@ from .forms import ProductForm
 
 
 def home(request):
-    # Выборка последних 5 продуктов (Доп. задание часть 1)
     products = Product.objects.all()
 
     # Вывод в консоль
@@ -49,7 +48,7 @@ def product_detail(request, pk):
     context = {
         'product': product
     }
-    return render(request, 'shop/product_detail.html', context)
+    return render(request, 'product_detail.html', context)
 
 def add_product(request):
     """Страница добавления нового товара."""
@@ -58,7 +57,7 @@ def add_product(request):
         form = ProductForm(request.POST, request.FILES)
         if form.is_valid():
             form.save() # Сохраняем в базу данных
-            return redirect('shop:home') # Перенаправляем на главную
+            return redirect('catalog:home') # Перенаправляем на главную
     else:
         form = ProductForm()
 

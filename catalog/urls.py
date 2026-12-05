@@ -1,7 +1,7 @@
 from django.urls import path
 from . import views
 
-app_name = 'shop' # Если у тебя уже есть app_name, не дублиру
+app_name = 'catalog'
 
 urlpatterns = [
     path('', views.home, name='home'),

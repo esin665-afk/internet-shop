@@ -14,7 +14,7 @@
                 {% endif %}
 
                 <h3>
-                    <a href="{% url 'shop:product_detail' product.pk %}">{{ product.name }}</a>
+                    <a href="{% url 'catalog:product_detail' product.pk %}">{{ product.name }}</a>
                 </h3>
 
                 <p>{{ product.description|truncatechars:100 }}</p>
