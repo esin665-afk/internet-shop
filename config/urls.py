@@ -6,6 +6,7 @@ from django.urls import path, include
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('', include('catalog.urls')),  # <-- Добавь эту строку
+    path('blogs/', include('blog.urls')),
 ]
 
 if settings.DEBUG:

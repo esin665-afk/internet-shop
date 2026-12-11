@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ post.title }} | Блог{% endblock %}
+
+{% block content %}
+    <div class="blog-detail">
+        <h1>{{ post.title }}</h1>
+        <p class="text-muted">Опубликовано: {{ post.created_at|date:"d M Y H:i" }} | Просмотров: {{ post.views_count }}</p>
+
+        {% if post.preview %}
+            <img src="{{ post.preview.url }}" alt="{{ post.title }}" style="max-width: 100%; margin-bottom: 20px; border-radius: 8px;">
+        {% endif %}
+
+        <div class="content">
+            {{ post.content|linebreaks }}
+        </div>
+
+        <hr>
+        <a href="{% url 'blog:blogpost_update' post.pk %}" class="btn btn-secondary">Редактировать</a>
+        <a href="{% url 'blog:blogpost_delete' post.pk %}" class="btn btn-danger">Удалить</a>
+        <a href="{% url 'blog:blogpost_list' %}" class="btn btn-primary">← К списку статей</a>
+    </div>
+{% endblock %}
